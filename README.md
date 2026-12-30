@@ -1,5 +1,3 @@
-# Mohamed Wahba
-
 CS student in Egypt, moving toward cybersecurity. I learn by building.
 
 **Now**
